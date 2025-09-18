@@ -1,0 +1,16 @@
+src/
+tsconfig.json
+*.test.ts
+*.test.tsx
+*.test.js
+*.test.jsx
+.git/
+.gitignore
+node_modules/
+coverage/
+.nyc_output/
+.DS_Store
+*.log
+yarn.lock
+package-lock.json
+assets/
